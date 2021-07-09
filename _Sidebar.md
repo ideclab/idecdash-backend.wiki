@@ -1,7 +1,5 @@
-# aaaa
-asdasd
-as
-d
-asd
-a
-sd
+## Componentes IDECDash
+- Sobre IDECDash 
+- IDECDash Data Updater
+- IDECDash Backend
+- IDECDash Frontend 
