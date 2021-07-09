@@ -1,4 +1,4 @@
-### Visualización por módulo
+### 1) Visualización por módulo
 **Propósito:**
 - Reflejar el progreso de completación de cada módulo en base al acceso de sus recursos.
 
@@ -10,7 +10,7 @@ porcentaje global de completación para el grupo de curso basado en los y las es
 
 ***
 
-### Visualización por tipo de recurso
+### 2) Visualización por tipo de recurso
 
 **Propósito**
 1. Mostrar la distribución de los diferentes tipos de recursos utilizados
@@ -31,7 +31,7 @@ visualización por cada categoría.
 
 ***
 
-### Visualización por tipo de archivos
+### 3) Visualización por tipo de archivos
 
 **Propósito**
 1. Mostrar la distribución de los diferentes tipos de archivos subidos al curso.
@@ -52,7 +52,7 @@ visualización por cada categoría en conjunto a la suma de descargas.
 
 ***
 
-### Interacción por recurso
+### 4) Interacción por recurso
 
 **Propósito**
 - Identificar recursos con los cuales los estudiantes no están interactuando.
@@ -62,7 +62,7 @@ visualización por cada categoría en conjunto a la suma de descargas.
 
 ***
 
-### Visualización de recursos
+### 5) Visualización de recursos
 
 **Propósito**
 - Identificar qué recursos son los más visualizados por el estudiante.
@@ -73,7 +73,7 @@ visualización por cada categoría en conjunto a la suma de descargas.
 
 ***
 
-### Comunicación del curso
+### 6) Comunicación del curso
 
 **Propósito**
 - Reflejar si hay comunicación en el curso dentro de la plataforma e identificar el canal más utilizado por los y las estudiantes.
@@ -87,21 +87,7 @@ Finalmente basados en el total del contenido generado se calculará el porcentaj
 
 ***
 
-### Comunicación del curso
-
-**Propósito**
-- Reflejar si hay comunicación en el curso dentro de la plataforma e identificar el canal más utilizado por los y las estudiantes.
-
-**Criterio**
-- Se contabilizan entradas (comentarios) en todos los foros no evaluados creados en el curso y de igual forma se contabilizan los mensajes enviados
-por la herramienta de mail que provee canvas. Los mensajes y las entradas serán consideradas sin importar su destinatario, siempre y cuando los autores tengan un rol de estudiante dentro del curso.
-Finalmente basados en el total del contenido generado se calculará el porcentaje de uso de cada herramienta.
-**Observación:** Solo se consideran foros no evaluados, del contrario la evaluación puede condicionar la participación de los y las estudiantes.
-
-
-***
-
-### Pánico de evaluación
+### 7) Pánico de evaluación
 
 **Propósito**
 - Identificar los recursos vistos previos a la fecha de inicio de una evaluación y los recursos vistos posteriormente a la fecha de cierre de la evaluación.
@@ -111,3 +97,14 @@ Finalmente basados en el total del contenido generado se calculará el porcentaj
 Luego se suma el total de visitas para cada recurso y se cuentan los recursos diferentes vistos por cada día como un contador general.
 **Observación:** Solo se considerarán evaluaciones que tengan configurada una fecha de inicio y término.
 
+***
+
+### 8) 
+
+**Propósito**
+1. Mostrar en qué jornadas los estudiantes suelen interactuar más con el curso.
+2. Identificar de forma particular qué estudiantes y qué días han ingresado al curso.
+
+**Criterio**
+- Propósito 1: Se agrupan las interacciones por día de la semana y jornada horaria de todos los y las estudiantes, entregando un total de interacciones por jornada y día de la semana para el mes en cuestión.
+- Propósito 2: Se obtienen todas las conexiones al curso del mes en cuestión, dichas conexiones se generan a la hora de procesar la actividad de los y las estudiantes dentro del curso.
