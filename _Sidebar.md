@@ -1,6 +1,7 @@
 ## IDECDash
 - Sobre IDECDash 
 - Reportes
+- Instalación
 
 ## Componentes IDECDash
 - IDECDash Data Updater
