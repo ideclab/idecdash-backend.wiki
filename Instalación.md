@@ -8,4 +8,4 @@ Cada componente cuenta con su guía de instalación y configuración, por lo cua
 
 **¿En que orden debería instalarlos?**
 
-En cualquiera, los componentes no tienen dependencias entre si para instalarlos pero si para su funcionamiento.
+En cualquiera, los componentes no tienen dependencias entre si para instalarlos pero si deben estar todos instalados para el correcto funcionamiento de IDECDash.
