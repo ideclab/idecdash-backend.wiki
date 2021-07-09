@@ -7,4 +7,5 @@ Cada componente cuenta con su guía de instalación y configuración, por lo cua
 - IDECDash Frontend 
 
 **¿En que orden debería instalarlos?**
+
 En cualquiera, los componentes no tienen dependencias entre si para instalarlos pero si para su funcionamiento.
