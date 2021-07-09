@@ -99,7 +99,7 @@ Luego se suma el total de visitas para cada recurso y se cuentan los recursos di
 
 ***
 
-### 8) 
+### 8) Interacciones del curso
 
 **Propósito**
 1. Mostrar en qué jornadas los estudiantes suelen interactuar más con el curso.
