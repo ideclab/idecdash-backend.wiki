@@ -25,7 +25,7 @@ La descarga de datos se realiza con un script en nodejs que provee instructure (
 
 ***
 
-2) IDECdash Backend: Se monta como una aplicación de Laravel tradicional, pero existen nuevas variables en el fichero de entorno que deben ser definidas para las redirecciones y autorización de OAuth.
+**2) IDECdash Backend:** Se monta como una aplicación de Laravel tradicional, pero existen nuevas variables en el fichero de entorno que deben ser definidas para las redirecciones y autorización de OAuth.
 
 Las nuevas claves son auto explicativas, sin embargo, las que comienzan con el prefijo “CANVAS_” son las claves correspondientes a OAuth, los valores de estas son entregados por el LMS luego de registrar una nueva integración OAuth, de todas formas en el readme.md de dicho componente se puede leer una breve descripción de cada clave en el apartado configuración.
 
@@ -34,5 +34,5 @@ La creación de las tablas de Canvas Data Portal no se encuentra en las migracio
 
 ***
 
-3) IDECdash Frontend:  Se monta como una aplicación Vue JS tradicional, puede utilizar [Vue-Cli](https://cli.vuejs.org/) para simplificar la compilación. Dentro del proyecto se deberá configurar el archivo llamado CONFIG.js, este posee variables de entorno para definir la URL de lanzamiento de OAuth y el dominio de IDECdash Backend, luego de las modificaciones vuelva a compilar el proyecto y cargue los archivos resultantes en su servidor.
+**3) IDECdash Frontend:**  Se monta como una aplicación Vue JS tradicional, puede utilizar [Vue-Cli](https://cli.vuejs.org/) para simplificar la compilación. Dentro del proyecto se deberá configurar el archivo llamado CONFIG.js, este posee variables de entorno para definir la URL de lanzamiento de OAuth y el dominio de IDECdash Backend, luego de las modificaciones vuelva a compilar el proyecto y cargue los archivos resultantes en su servidor.
 
