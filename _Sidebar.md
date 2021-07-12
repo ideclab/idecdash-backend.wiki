@@ -9,5 +9,4 @@
 - IDECDash Frontend 
 
 ## IDECDash Backend 
-- A grandes rasgos
-- 
+- Caracteristicas
